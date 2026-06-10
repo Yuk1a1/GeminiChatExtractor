@@ -1,0 +1,10 @@
+# チャット履歴（プライバシー保護のため絶対にPushしない）
+*.txt
+*.md
+
+# AIエージェント設定ファイル
+.agent/
+agent.md
+
+# 除外したくないMarkdownは例外設定
+!README.md
